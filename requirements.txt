@@ -1,7 +1,7 @@
-streamlit
-pandas
-numpy
-scikit-learn
-jupyter
-matplotlib
-seaborn
+streamlit>=1.50
+pandas>=2.2
+numpy>=2.0
+scikit-learn==1.9.1
+joblib>=1.4
+matplotlib>=3.9
+seaborn>=0.13

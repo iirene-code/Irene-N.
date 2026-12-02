@@ -8,9 +8,9 @@ import seaborn as sns
 import streamlit as st
 
 
-ROOT_DIR = Path(__file__).resolve().parents[1]
-DATA_PATH = ROOT_DIR / "data" / "processed" / "inferencia_df_transformado.csv"
-MODEL_PATH = ROOT_DIR / "models" / "modelo_final.joblib"
+ROOT_DIR = Path(__file__).resolve().parent
+DATA_PATH = ROOT_DIR / "inferencia_df_transformado.csv"
+MODEL_PATH = ROOT_DIR / "modelo_final.joblib"
 LAG_COLUMNS = [f"unidades_vendidas_lag_{day}" for day in range(1, 8)]
 MOVING_AVERAGE_CANDIDATES = (
     "unidades_vendidas_ma7",
