@@ -4,7 +4,9 @@ Aplicación web interactiva hecha con **Streamlit** que simula las ventas diaria
 
 Eliges un producto, un descuento y un escenario de precios de la competencia, y la app proyecta las unidades vendidas y los ingresos día a día.
 
-🔗 **Demo en vivo:** _(añade aquí la URL de Streamlit cuando la publiques)_
+🔗 **Demo en vivo:** [irene-n-ntcusawlv4hiuzrukcdkgw.streamlit.app](https://irene-n-ntcusawlv4hiuzrukcdkgw.streamlit.app/)
+
+[![Abrir en Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://irene-n-ntcusawlv4hiuzrukcdkgw.streamlit.app/)
 
 ## ✨ Qué hace
 
